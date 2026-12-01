@@ -118,8 +118,10 @@ function renderResults(){
 }
 const diagrams = {
   framework: {
-    alt: 'DTPR training and inference with schematic scenes, from two overlap targets to the retained box.',
-    caption: 'The public diagram uses original schematic scenes. The fixed fusion rule retains box 8288 at its original coordinates, rank 5 and IoU 0.959 in the archived T1800 example.'
+    image: 'paper-assets/paper-figures/framework.webp?v=770eebdf6724',
+    fullSize: 'downloads/DTPR-framework.pdf?v=770eebdf6724',
+    alt: 'DTPR training and inference, with SynRailObs and T1800 image panels showing candidate boxes and the retained obstacle box.',
+    caption: 'Figure 1. Offline supervision and online ranking in DTPR. In the T1800 example, box 8288 ranks fifth and has an IoU of 0.959 with the reference annotation.'
   },
   'quality-head': {
     alt: 'Quality head from the region-context descriptor and box scalars to a sigmoid estimate.',
@@ -127,10 +129,10 @@ const diagrams = {
   }
 };
 function renderDiagram(){
-  const path = 'paper-assets/paper-figures/' + diagram + '.webp';
+  const path = diagrams[diagram].image || 'paper-assets/paper-figures/' + diagram + '.webp';
   $('#method-diagram').src = path;
   $('#method-diagram').alt = diagrams[diagram].alt;
-  $('#diagram-link').href = path;
+  $('#diagram-link').href = diagrams[diagram].fullSize || path;
   $('#diagram-caption').textContent = diagrams[diagram].caption;
 }
 function renderCost(){

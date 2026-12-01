@@ -9,7 +9,7 @@
   <link rel="icon" href="paper-assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="paper.css?v=20261201-dtpr">
   <script defer src="data.js?v=20261201-dtpr"></script>
-  <script defer src="paper.js?v=20261201-dtpr"></script>
+  <script defer src="paper.js?v=770eebdf6724"></script>
 </head>
 <body>
 <a class="skip" href="#comparison">Skip to detection examples</a>
@@ -32,7 +32,7 @@
 <section class="section shell" id="method">
   <div class="section-heading"><h2>How DTPR chooses a box</h2><p>The two heads share frozen YOLO-World features and learn from 1,024 partially annotated source images. The first target is the highest IoU with a source annotation. The second takes the highest IoU across annotations and cached PF-RPN proposals. At inference, spatial reciprocal-rank fusion combines both quality rankings and the semantic ranking, preserving the original box coordinates.</p></div>
   <div class="diagram-toolbar"><div class="segmented" id="diagram-tabs" aria-label="Method figure"><button class="active" data-diagram="framework" aria-pressed="true">Framework</button><button data-diagram="quality-head" aria-pressed="false">Quality head</button></div></div>
-  <figure class="paper-figure"><a id="diagram-link" class="diagram-link" href="paper-assets/paper-figures/framework.webp" target="_blank" rel="noopener"><img id="method-diagram" src="paper-assets/paper-figures/framework.webp" alt="DTPR training and inference with schematic scenes, from two overlap targets to the retained box."></a><figcaption id="diagram-caption">The public diagram uses original schematic scenes. The fixed fusion rule retains box 8288 at its original coordinates, rank 5 and IoU 0.959 in the archived T1800 example.</figcaption></figure>
+  <figure class="paper-figure"><a id="diagram-link" class="diagram-link" href="downloads/DTPR-framework.pdf?v=770eebdf6724" target="_blank" rel="noopener"><img id="method-diagram" src="paper-assets/paper-figures/framework.webp?v=770eebdf6724" alt="DTPR training and inference, with SynRailObs and T1800 image panels showing candidate boxes and the retained obstacle box."></a><figcaption id="diagram-caption">Figure 1. Offline supervision and online ranking in DTPR. In the T1800 example, box 8288 ranks fifth and has an IoU of 0.959 with the reference annotation.</figcaption></figure>
 </section>
 
 <section class="section shell" id="controls">
@@ -82,7 +82,7 @@
 
 <section class="section section-tinted" id="resources"><div class="shell">
   <div class="section-heading"><div><h2>Figures and downloads</h2></div><p>Compare how the output budget and the choice of quality target affect recall. The full numerical benchmark table is available as a CSV.</p></div>
-  <div class="resource-links"><a href="downloads/DTPR-framework.pdf" download>Framework diagram (vector PDF)</a><a href="downloads/DTPR-benchmark-results.csv" download>Benchmark results (CSV)</a></div>
+  <div class="resource-links"><a href="downloads/DTPR-framework.pdf?v=770eebdf6724" download>Paper Figure 1 (PDF)</a><a href="downloads/DTPR-benchmark-results.csv" download>Benchmark results (CSV)</a></div>
   <div class="resource-grid">
     <a href="paper-assets/paper-figures/budget-recall.webp" target="_blank" rel="noopener"><img src="paper-assets/paper-figures/budget-recall.webp" loading="lazy" alt="Recall curves from one to one hundred outputs on ROD and T1800."><span>Output budget and recall. DTPR reaches native Top25 recall using four outputs on ROD and five on T1800.</span></a>
     <a href="paper-assets/paper-figures/quality-complementarity.webp" target="_blank" rel="noopener"><img src="paper-assets/paper-figures/quality-complementarity.webp" loading="lazy" alt="Recall by supervision target and fusion configuration across three datasets."><span>Quality-target comparison. Adding expanded quality to semantic and source-quality fusion increases R50@25 by 11.90 percentage points on ROD and 9.64 on T1800.</span></a>
