@@ -26,6 +26,7 @@
     <p class="hero-authors">Zhizheng Sun, Xiaomin Zhu, Jian Liu, Yidong Liu, Sitong Jiao and Runtong Zhang</p>
     <p class="hero-abstract">A railway obstacle can already have an accurate candidate box and still disappear from the detector’s top 25 outputs. We train one head to estimate overlap with source annotations and a second to estimate overlap with annotations and offline teacher proposals. <strong>Dual-target proposal reranking (DTPR)</strong> uses these signals to reorder the frozen detector’s candidates.</p>
     <div class="hero-actions"><a class="button primary" href="#method">Explore the framework</a><a class="button subtle" href="#results">Benchmark results</a><a class="text-link" href="#videos">Watch examples</a></div>
+    <p class="release-note">After publication, this page will link to the paper, its supplementary materials and the project repository.</p>
   </div>
 </section>
 
@@ -81,8 +82,8 @@
 </div></section>
 
 <section class="section section-tinted" id="resources"><div class="shell">
-  <div class="section-heading"><div><h2>Figures and downloads</h2></div><p>Compare how the output budget and the choice of quality target affect recall. The full numerical benchmark table is available as a CSV.</p></div>
-  <div class="resource-links"><a href="downloads/DTPR-framework.pdf?v=770eebdf6724" download>Paper Figure 1 (PDF)</a><a href="downloads/DTPR-benchmark-results.csv" download>Benchmark results (CSV)</a></div>
+  <div class="section-heading"><div><h2>Project figures and results</h2></div><p>Compare how the output budget and the choice of quality target affect recall. The CSV contains the values shown in the benchmark table.</p></div>
+  <div class="resource-links"><a href="downloads/DTPR-framework.pdf?v=770eebdf6724" download>Framework figure (one-page PDF)</a><a href="downloads/DTPR-benchmark-results.csv" download>Benchmark results (CSV)</a></div>
   <div class="resource-grid">
     <a href="paper-assets/paper-figures/budget-recall.webp" target="_blank" rel="noopener"><img src="paper-assets/paper-figures/budget-recall.webp" loading="lazy" alt="Recall curves from one to one hundred outputs on ROD and T1800."><span>Output budget and recall. DTPR reaches native Top25 recall using four outputs on ROD and five on T1800.</span></a>
     <a href="paper-assets/paper-figures/quality-complementarity.webp" target="_blank" rel="noopener"><img src="paper-assets/paper-figures/quality-complementarity.webp" loading="lazy" alt="Recall by supervision target and fusion configuration across three datasets."><span>Quality-target comparison. Adding expanded quality to semantic and source-quality fusion increases R50@25 by 11.90 percentage points on ROD and 9.64 on T1800.</span></a>
