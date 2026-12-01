@@ -3,6 +3,7 @@
     <span class="card-index">01 · PRIMARY</span>
     <h3>Intelligent Railway Perception</h3>
     <p>Real-time visual perception for smart railways, spanning rail-scene semantic segmentation, small railway-signal detection, fare-evasion analysis, and edge–cloud semantic communication.</p>
+    <p><a class="paper-link" href="/research/dtpr/">DTPR project: Open-vocabulary railway obstacle detection</a></p>
     <div class="topic-tags"><span>Semantic Segmentation</span><span>Small Objects</span><span>Edge–Cloud</span></div>
   </article>
   <article class="focus-card">
